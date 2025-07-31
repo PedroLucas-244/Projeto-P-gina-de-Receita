@@ -1,0 +1,8 @@
+.container{
+    width: 450px;
+    background-color: #F0E8C2;
+}
+
+.container .main-image{
+    width: 376px;
+}
